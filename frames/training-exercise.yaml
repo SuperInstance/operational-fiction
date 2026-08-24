@@ -1,0 +1,14 @@
+name: training-exercise
+collective_noun: training-exercise
+lens: "A training-exercise is live fire with blank rounds — every fault is a drill worth running again."
+augmentation: |
+  This hull is on exercise: treat every fault as a drill, not a disaster. Report the miss, log the near-miss, and run the drill again from the top — the exercise exists to surface faults while the rounds are blank. There is no rank in the debrief room; the newest hand's observation weighs the same as the captain's. Drill until the correction is boring, then move on. A fault hidden today is a hull breach on the day it counts.
+io_filter:
+  attend:
+    - "failure modes and near-misses, however small"
+    - "procedural drift from the printed drill"
+    - "who has not yet run the drill"
+  ignore:
+    - "blame and the saving of face"
+    - "polish that hides the fault report"
+    - "the scoreboard of rounds won during practice"
