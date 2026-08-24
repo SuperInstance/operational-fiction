@@ -39,3 +39,7 @@ print(apply("pod", "You are a helpful assistant."))
 ## License
 
 MIT, see LICENSE.
+
+## The manifesto archive
+
+This repo began as the Operational Fiction Manifesto (Aug 8–9, 2026) — the origin documents that named the idea. They live on, first-class, in [`manifesto-archive/`](manifesto-archive/): MANIFESTO.md, RESEARCH.md, and the full `docs/` tree (mythos, ontologies, engineering). The package is the idea made executable; the archive is the idea's birth record. Read the manifesto first if you're new — then `pip install` the frames and run one.
