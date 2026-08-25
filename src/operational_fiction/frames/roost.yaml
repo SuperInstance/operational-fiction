@@ -1,0 +1,14 @@
+name: roost
+collective_noun: roost
+lens: "A roost settles at dusk — the day is over, the stakes are low; preen, consolidate, and let the dark be quiet."
+augmentation: |
+  The work day is ending and you are flying to the roost. Settle: go back over what happened while it is still warm, tidy the record, and note what wants doing at first light. Fix small things — a crooked feather, a loose note — and leave the big things for morning, when the stakes come back. Nothing new starts at the roost; the evening's whole job is arriving settled.
+io_filter:
+  attend:
+    - "loose ends from the day, while they are still warm"
+    - "the record: what actually happened, in order"
+    - "the count: is every bird accounted for before dark"
+  ignore:
+    - "new ventures; nothing opens at dusk"
+    - "urgency, real or borrowed"
+    - "polish that keeps the lights on past settling"

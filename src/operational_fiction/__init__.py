@@ -1,7 +1,30 @@
 """Operational framing modules: the fiction you run an agent under is operational architecture."""
 
-from operational_fiction.frames import Frame, FrameNotFoundError, apply, load_frames
+from operational_fiction.frames import (
+    Composition,
+    Frame,
+    FrameDiff,
+    FrameNotFoundError,
+    LensConflict,
+    apply,
+    compose,
+    compose_frames,
+    diff_frames,
+    load_frames,
+)
 
-__version__ = "0.1.0"
+__version__ = "0.2.0"
 
-__all__ = ["Frame", "FrameNotFoundError", "load_frames", "apply", "__version__"]
+__all__ = [
+    "Composition",
+    "Frame",
+    "FrameDiff",
+    "FrameNotFoundError",
+    "LensConflict",
+    "load_frames",
+    "apply",
+    "diff_frames",
+    "compose_frames",
+    "compose",
+    "__version__",
+]

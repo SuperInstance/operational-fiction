@@ -13,16 +13,20 @@ EXPECTED_FRAMES = {
     "playground",
     "training-exercise",
     "night-watch",
+    "hive",
+    "roost",
+    "conspiracy",
+    "murder",
 }
 
 PACK_FIRST_SENTENCE = "You are running with a pack, not a committee."
 POD_FIRST_SENTENCE = "You move with a pod: signal early, signal small."
 
 
-def test_loads_all_six_frames():
+def test_loads_all_ten_frames():
     frames = load_frames()
     assert set(frames) == EXPECTED_FRAMES
-    assert len(frames) == 6
+    assert len(frames) == 10
 
 
 @pytest.mark.parametrize("name", sorted(EXPECTED_FRAMES))
