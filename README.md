@@ -1,5 +1,7 @@
 # operational-fiction
 
+![Six instrument frames lit on the night bulkhead — each frame a way of running the watch.](assets/images/hero-frames.jpg)
+
 A library of operational frames: the fiction you run an agent under is operational architecture.
 
 ## Thesis
