@@ -1,6 +1,6 @@
 # operational-fiction
 
-![Six instrument frames lit on the night bulkhead — each frame a way of running the watch.](assets/images/hero-frames.jpg)
+![Six instrument frames lit on the night bulkhead — each frame a way of running the watch.](https://raw.githubusercontent.com/SuperInstance/operational-fiction/main/assets/images/hero-frames.jpg)
 
 A library of operational frames: the fiction you run an agent under is operational architecture.
 
@@ -9,6 +9,12 @@ A library of operational frames: the fiction you run an agent under is operation
 The noun is the architecture. The collective noun you frame an agent with — a pack, a pod, a night-watch — is not decoration: it selects what the model attends to and what it ignores, the way a hull shape selects which water it moves through. Run the same agent as a pack and it drags meat home; run it as a night-watch and it logs quietly and wakes no one. Framing is operational: measurable in behavior, loadable from YAML, swappable between runs. This library ships ten frames and the rigging to apply, diff, and compose them.
 
 ## Quickstart
+
+```shell
+pip install operational-fiction   # the published library and the `opf` command
+```
+
+From a checkout of this repo:
 
 ```shell
 pip install -e ".[dev]"
