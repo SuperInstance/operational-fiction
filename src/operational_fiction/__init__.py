@@ -13,7 +13,7 @@ from operational_fiction.frames import (
     load_frames,
 )
 
-__version__ = "0.2.0"
+__version__ = "0.2.1"
 
 __all__ = [
     "Composition",

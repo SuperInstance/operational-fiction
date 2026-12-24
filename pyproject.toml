@@ -4,7 +4,8 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "operational-fiction"
-version = "0.2.0"
+version = "0.2.1"
+readme = "README.md"
 description = "Operational framing modules: the fiction you run an agent under is operational architecture."
 license = {text = "MIT"}
 requires-python = ">=3.10"
@@ -27,3 +28,8 @@ operational_fiction = ["frames/*.yaml"]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]
+
+[project.urls]
+Homepage = "https://github.com/SuperInstance/operational-fiction"
+Repository = "https://github.com/SuperInstance/operational-fiction"
+Issues = "https://github.com/SuperInstance/operational-fiction/issues"
